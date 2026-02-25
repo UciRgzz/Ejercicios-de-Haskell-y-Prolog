@@ -1,0 +1,15 @@
+192.168.1.1 /index.html 200
+10.0.0.5 /about 200
+192.168.1.1 /admin 404
+172.16.0.2 /api/data 500
+10.0.0.5 /index.html 200
+203.0.113.5 /login 200
+198.51.100.1 /api/users 404
+172.16.0.2 /dashboard 200
+203.0.113.5 /api/orders 500
+192.168.1.1 /products 200
+10.0.0.7 /index.html 200
+172.16.0.2 /api/data 200
+198.51.100.1 /login 200
+10.0.0.7 /admin 404
+203.0.113.5 /dashboard 200
